@@ -1,0 +1,130 @@
+{
+  "articles": [
+    {
+      "id": "article_1",
+      "title": "Yogyakarta dan Jakarta Paling Rentan Kesepian",
+      "imageUrl": "https://picsum.photos/300/200",
+      "author": "Coconut Gaming",
+      "content": "Kota Yogyakarta dan Jakarta tercatat sebagai dua wilayah dengan tingkat kesepian tertinggi. Para ahli menilai fenomena ini dipengaruhi oleh laju urbanisasi, kesibukan kerja, dan menurunnya interaksi sosial.",
+      "hasAudio": true
+    },
+    {
+      "id": "article_2",
+      "title": "London Kucurkan 5,8 Miliar Pounds untuk Kaltara",
+      "imageUrl": "https://picsum.photos/300/200",
+      "author": "Coconut Gaming",
+      "content": "Pemerintah Inggris melalui London mengumumkan investasi sebesar 5,8 miliar pounds untuk pembangunan infrastruktur di Kalimantan Utara. Dana ini difokuskan pada sektor energi terbarukan dan pelabuhan.",
+      "hasAudio": true
+    },
+    {
+      "id": "article_3",
+      "title": "Heboh Pertumbuhan Ekonomi, Apa Saja Data yang Tidak Nyambung?",
+      "imageUrl": "https://picsum.photos/80",
+      "category": "Kompas Brief",
+      "published_time": "2 jam lalu",
+      "author": "Coconut Gaming",
+      "content": "Meski pertumbuhan ekonomi Indonesia diklaim membaik, beberapa indikator justru menunjukkan ketimpangan dan penurunan daya beli masyarakat.",
+      "hasAudio": true
+    },
+    {
+      "id": "article_4",
+      "title": "Abdul Azis: Mundur dari Polisi, Jadi Bupati, Kini Terseret Korupsi",
+      "imageUrl": "https://picsum.photos/80",
+      "published_time": "29 menit lalu",
+      "author": "Coconut Gaming",
+      "content": "Mantan perwira polisi yang menjabat sebagai bupati ini kini terjerat kasus dugaan korupsi dana pembangunan infrastruktur di daerahnya."
+    },
+    {
+      "id": "article_5",
+      "title": "Heboh Pertumbuhan Ekonomi, Apa Saja Data yang Tidak Nyambung?",
+      "category": "Kompas Brief",
+      "published_time": "2 jam lalu",
+      "author": "Coconut Gaming",
+      "content": "Meskipun pemerintah mengumumkan pertumbuhan ekonomi positif, data lapangan menunjukkan kesenjangan semakin melebar."
+    },
+    {
+      "id": "article_6",
+      "title": "Abdul Azis: Mundur dari Polisi, Jadi Bupati, Kini Terseret Korupsi",
+      "published_time": "29 menit lalu",
+      "author": "Coconut Gaming",
+      "content": "Kasus korupsi yang menyeret mantan bupati ini memicu reaksi publik terkait integritas pejabat daerah."
+    },
+    {
+      "id": "article_7",
+      "title": "Kasus Pembunuhan Global: Ekonomi Lemah, Pembunuhan Bertambah",
+      "published_time": "5 menit lalu",
+      "content": "Data global menunjukkan peningkatan angka pembunuhan di negara-negara dengan kondisi ekonomi lemah."
+    },
+    {
+      "id": "article_8",
+      "title": "Cepat Emosi, Anak Muda Indonesia Gampang Membunuh",
+      "published_time": "5 menit lalu",
+      "content": "Psikolog memperingatkan tentang meningkatnya perilaku agresif di kalangan anak muda yang dipicu tekanan sosial dan ekonomi."
+    },
+    {
+      "id": "article_9",
+      "title": "Pembunuhan oleh Keluarga, dari Suami Bunuh Istri hingga Ibu Bunuh Anak",
+      "published_time": "5 menit lalu",
+      "content": "Fenomena pembunuhan dalam lingkup keluarga memicu kekhawatiran dan perlunya edukasi kesehatan mental."
+    },
+    {
+      "id": "article_10",
+      "category": "Kampanye Pamungkas Anies, Prabowo, dan Ganjar",
+      "title": "Di Jakarta, Prabowo Tinggalkan Lokasi Kampanye Akbar di GBK",
+      "published_time": "1 menit lalu",
+      "imageUrl": "https://picsum.photos/400/200",
+      "content": "Dalam kampanye pamungkas di Gelora Bung Karno, Prabowo sempat meninggalkan lokasi sebelum acara selesai."
+    },
+    {
+      "id": "article_11",
+      "title": "Megawati Bernyanyi dan Berjoget saat Kampanye Ganjar-Mahfud di Semarang",
+      "published_time": "5 menit lalu",
+      "content": "Megawati tampil menghibur dengan bernyanyi dan berjoget saat menghadiri kampanye Ganjar-Mahfud."
+    },
+    {
+      "id": "article_12",
+      "title": "Gibran Harap Semua Pendukung di GBK Coblos No 2 di TPS",
+      "published_time": "15 menit lalu",
+      "content": "Gibran mengajak para pendukungnya untuk menggunakan hak pilih pada hari pemungutan suara."
+    },
+    {
+      "id": "article_13",
+      "title": "Presiden Minta 'Bola Panas' Kadin Jangan Dilempar ke Dirinya",
+      "imageUrl": "https://picsum.photos/seed/f1/160/160",
+      "content": "Presiden meminta Kadin untuk menyelesaikan masalah internal tanpa melibatkan dirinya."
+    },
+    {
+      "id": "article_14",
+      "title": "Presiden Minta 'Bola Panas' Kadin Jangan Dilempar ke Dirinya",
+      "imageUrl": "https://picsum.photos/seed/f2/160/160",
+      "content": "Pernyataan Presiden menegaskan peran organisasi dalam menjaga stabilitas ekonomi."
+    },
+    {
+      "id": "article_15",
+      "title": "Presiden Minta 'Bola Panas' Kadin Jangan Dilempar ke Dirinya",
+      "imageUrl": "https://picsum.photos/seed/f3/160/160",
+      "content": "Presiden menekankan pentingnya sinergi antara pemerintah dan dunia usaha."
+    },
+    {
+      "id": "article_16",
+      "title": "BRI SUPER LEAGUE",
+      "description": "Kompetisi sepak bola terbaik Indonesia memasuki babak baru dengan format yang lebih menarik.",
+      "imageUrl": "https://picsum.photos/400/200",
+      "content": "Liga sepak bola nasional menghadirkan format baru untuk meningkatkan daya tarik penonton."
+    },
+    {
+      "id": "article_17",
+      "title": "BRI SUPER LEAGUE",
+      "description": "Versi tanpa gambar.",
+      "content": "Liga sepak bola nasional versi ringkas untuk penonton yang hanya ingin mengetahui hasil dan klasemen."
+    },
+    {
+      "id": "article_18",
+      "title": "Celaka 12! Ini 12 Kisah Pembunuhan dan Pesan di Baliknya",
+      "description": "Dua belas kasus pembunuhan dan analisis data oleh Tim Jurnalisme Data Harian Kompas.",
+      "imageUrl": "https://picsum.photos/400/200",
+      "content": "Liga sepak bola nasional versi ringkas untuk penonton yang hanya ingin mengetahui hasil dan klasemen."
+    }
+  ]
+}
+

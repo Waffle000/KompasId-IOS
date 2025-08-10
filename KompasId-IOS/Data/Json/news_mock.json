@@ -1,0 +1,231 @@
+{
+    "sections": [
+        {
+            "id": "featured_1",
+            "type": "featured",
+            "title": "Pilihan Redaksi",
+            "data": {
+                "articles": [
+                    {
+                        "id": "article_1",
+                        "title": "Yogyakarta dan Jakarta Paling Rentan Kesepian",
+                        "description": null,
+                        "imageUrl": "https://picsum.photos/300/200",
+                        "author": "Coconut Gaming"
+                    },
+                    {
+                        "id": "article_2",
+                        "title": "London Kucurkan 5,8 Miliar Pounds untuk Kaltara",
+                        "description": null,
+                        "imageUrl": "https://picsum.photos/300/200",
+                        "author": "Coconut Gaming"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "article_list_1",
+            "type": "highlightArticleList",
+            "title": "Mungkin Anda Suka",
+            "data": {
+                "articles": [
+                    {
+                        "id": "article_3",
+                        "title": "Heboh Pertumbuhan Ekonomi, Apa Saja Data yang Tidak Nyambung?",
+                        "description": null,
+                        "imageUrl": "https://picsum.photos/80",
+                        "category": "Kompas Brief",
+                        "published_time": "2 jam lalu",
+                        "author": "Coconut Gaming",
+                        "hasAudio" : true
+                    },
+                    {
+                        "id": "article_4",
+                        "title": "Abdul Azis: Mundur dari Polisi, Jadi Bupati, Kini Terseret Korupsi",
+                        "description": null,
+                        "imageUrl": "https://picsum.photos/80",
+                        "category": null,
+                        "published_time": "29 menit lalu",
+                        "author": "Coconut Gaming",
+                        "hasAudio" : true
+                    }
+                ],
+                "showMore": false,
+                "moreText": null
+            }
+        },
+        {
+            "id": "article_list_2",
+            "type": "newsArticleList",
+            "title": "Mungkin Anda Suka",
+            "data": {
+                "articles": [
+                    {
+                        "id": "article_5",
+                        "title": "Heboh Pertumbuhan Ekonomi, Apa Saja Data yang Tidak Nyambung?",
+                        "description": null,
+                        "imageUrl": null,
+                        "category": "Kompas Brief",
+                        "published_time": "2 jam lalu",
+                        "author": "Coconut Gaming"
+                    },
+                    {
+                        "id": "article_6",
+                        "title": "Abdul Azis: Mundur dari Polisi, Jadi Bupati, Kini Terseret Korupsi",
+                        "description": null,
+                        "imageUrl": null,
+                        "category": null,
+                        "published_time": "29 menit lalu",
+                        "author": "Coconut Gaming"
+                    }
+                ],
+                "showMore": false,
+                "moreText": null
+            }
+        },
+        {
+            "id": "topics_1",
+            "type": "topics",
+            "title": "Topik Hangat",
+            "data": {
+                "topics": [
+                    {
+                        "id": "t1",
+                        "title": "SENJATA NUKLIR",
+                        "imageUrl": "https://picsum.photos/60"
+                    },
+                    {
+                        "id": "t2",
+                        "title": "OTT KPK",
+                        "imageUrl": "https://picsum.photos/60"
+                    },
+                    {
+                        "id": "t3",
+                        "title": "PERTUMBUHAN EKONOMI",
+                        "imageUrl": "https://picsum.photos/60"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "ads_1",
+            "type": "ads",
+            "title": "",
+            "data": {
+                "url": "https://picsum.photos/400/200"
+            }
+        },
+        {
+            "id": "campaign_1",
+            "type": "campaign",
+            "title": "Nama Widget",
+            "data": {
+                "url": "https://picsum.photos/400/200"
+            }
+        },
+        {
+            "id": "breaking_1",
+            "type": "breakingNews",
+            "title": "",
+            "data": {
+                "headline": "Celaka 12! Ini 12 Kisah Pembunuhan dan Pesan di Baliknya",
+                "subheadline": "Dua belas kasus pembunuhan dan analisis data oleh Tim Jurnalisme Data Harian Kompas.",
+                "article_id" : "article_18",
+                "hasAudio" : true,
+                "breaking_news_image_url" : "https://picsum.photos/400/200",
+                "published_time": "5 menit lalu",
+                "articles": [
+                    {
+                        "id": "article_7",
+                        "title": "Kasus Pembunuhan Global: Ekonomi Lemah, Pembunuhan Bertambah",
+                        "published_time": "5 menit lalu"
+                    },
+                    {
+                        "id": "article_8",
+                        "title": "Cepat Emosi, Anak Muda Indonesia Gampang Membunuh",
+                        "published_time": "5 menit lalu"
+                    },
+                    {
+                        "id": "article_9",
+                        "title": "Pembunuhan oleh Keluarga, dari Suami Bunuh Istri hingga Ibu Bunuh Anak",
+                        "published_time": "5 menit lalu"
+                    }
+                ],
+                "source": "Harian Kompas"
+            }
+        },
+        {
+            "id": "live_report_1",
+            "type": "liveReport",
+            "title": "",
+            "data": {
+                "report_type": "Reportase Langsung",
+                "main_article": {
+                    "id": "article_10",
+                    "category": "Kampanye Pamungkas Anies, Prabowo, dan Ganjar",
+                    "title": "Di Jakarta, Prabowo Tinggalkan Lokasi Kampanye Akbar di GBK",
+                    "published_time": "1 menit lalu",
+                    "imageUrl": "https://picsum.photos/400/200"
+                },
+                "related_articles": [
+                    {
+                        "id": "article_11",
+                        "title": "Megawati Bernyanyi dan Berjoget saat Kampanye Ganjar-Mahfud di Semarang",
+                        "published_time": "5 menit lalu"
+                    },
+                    {
+                        "id": "article_12",
+                        "title": "Gibran Harap Semua Pendukung di GBK Coblos No 2 di TPS",
+                        "published_time": "15 menit lalu"
+                    }
+                ],
+                "more_reports": {
+                    "label": "Lihat laporan lainnya",
+                    "count": "5+"
+                },
+                "featured_articles": [
+                    {
+                        "id": "article_13",
+                        "title": "Presiden Minta 'Bola Panas' Kadin Jangan Dilempar ke Dirinya",
+                        "imageUrl": "https://picsum.photos/seed/f1/160/160"
+                    },
+                    {
+                        "id": "article_14",
+                        "title": "Presiden Minta 'Bola Panas' Kadin Jangan Dilempar ke Dirinya",
+                        "imageUrl": "https://picsum.photos/seed/f2/160/160"
+                    },
+                    {
+                        "id": "article_15",
+                        "title": "Presiden Minta 'Bola Panas' Kadin Jangan Dilempar ke Dirinya",
+                        "imageUrl": "https://picsum.photos/seed/f3/160/160"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "single_1",
+            "type": "singleArticle",
+            "title": "",
+            "data": {
+                "article": {
+                    "id": "article_16",
+                    "title": "BRI SUPER LEAGUE",
+                    "description": "Kompetisi sepak bola terbaik Indonesia memasuki babak baru dengan format yang lebih menarik.",
+                    "imageUrl": "https://picsum.photos/400/200"
+                }
+            }
+        },
+        {
+            "id": "single_2",
+            "type": "singleArticle",
+            "title": "",
+            "data": {
+                "article": {
+                    "id": "article_17",
+                    "title": "BRI SUPER LEAGUE",
+                    "description": "Versi tanpa gambar."
+                }
+            }
+        }
+    ]
+}
